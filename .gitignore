@@ -1,0 +1,56 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Database dumps & backups (keep sanitized database/schema.sql only)
+*.sql
+!database/schema.sql
+*.sql.gz
+*.sqlite
+*.sqlite3
+*.db
+
+# Logs & runtime state
+/logs/*
+!/logs/.gitkeep
+
+# User uploads & generated files
+/uploads/*
+!/uploads/.gitkeep
+!/uploads/barang/
+/uploads/barang/*
+!/uploads/barang/.gitkeep
+!/uploads/bukti_bayar/
+/uploads/bukti_bayar/*
+!/uploads/bukti_bayar/.gitkeep
+!/uploads/profile/
+/uploads/profile/*
+!/uploads/profile/.gitkeep
+!/uploads/profiles/
+/uploads/profiles/*
+!/uploads/profiles/.gitkeep
+!/uploads/surat_peminjaman/
+/uploads/surat_peminjaman/*
+!/uploads/surat_peminjaman/.gitkeep
+
+# Cache & temp
+*.log
+*.tmp
+*.bak
+*.old
+.phpunit.result.cache
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
